@@ -364,7 +364,7 @@
     "primary": {
       "type": "button",
       "label": "Demo",
-      "href": "https://bitscale.fillout.com/bitscale-demo"
+      "href": "https://book.bitscale.ai/demo"
     }
   },
   "footer": {
